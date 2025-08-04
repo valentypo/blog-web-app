@@ -1,0 +1,27 @@
+<%- include("partials/header.ejs") %>
+
+<div class="main-container no-center">
+
+    <% if (locals.blogs && blogs.length > 0) { %>
+        <% blogs.forEach(blog => { %>
+            <div class="post">
+                <h2><%= blog.title %></h2>
+                <p><%= blog.content %></p>
+                <form action="/edit/<%= blog.id %>" method="POST" class="view-page-btn">
+                    <button id="edit-btn" type="submit">Edit Post</button>
+                </form>
+                <form action="/delete/<%= blog.id %>" method="POST" class="view-page-btn">
+                    <button id="delete-btn" type="submit">Delete Post</button>
+                </form>
+            </div>
+        <% }) %>
+
+    <% } else { %>
+        <div class="no-blogs">
+            <h2>No Blogs Posted Yet.</h2>
+        </div>
+    <% } %>
+    
+</div>
+
+<%- include("partials/footer.ejs") %>

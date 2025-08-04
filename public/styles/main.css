@@ -1,0 +1,160 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(78, 53, 41);
+    overflow-x: hidden;
+}
+
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 95vh;
+    width: 100vw;
+}
+
+.main-content{
+    text-align: center;
+    height: 25vh;
+    width: 20vw;
+}
+
+.buttons{
+    font-family: "Roboto", sans-serif;
+    height: 40px;
+    border-radius: 30px;
+    padding: 0 15px;
+    background-color: blanchedalmond;
+}
+
+#view{
+    background-color: burlywood;
+}
+
+a{
+    color: rgb(241, 240, 181);
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.navbar{
+    height: 4.5vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid rgb(241, 240, 181);
+    background-color: rgb(31, 31, 31);
+}
+
+.navbar-links{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 30vw;
+}
+
+footer{
+    height: 3vh;
+    position: fixed;
+    left: 10px;
+    bottom: 30px;
+}
+
+.footer-text{
+    padding-left: 15px;
+    color: white;
+}
+
+.no-blogs{
+    height: 10vh;
+    width: 100vw;
+    padding: 0 20px;
+    font-size: 1.5rem;
+    color: bisque;
+}
+
+.no-center{
+    display: block;
+    justify-content: start;
+    align-items: start;
+}
+
+.blog-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30vw;
+    min-height: 30vh;
+    background-color: rgb(196, 166, 111);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.form-label{
+    font-weight: bolder;
+    color: rgb(65, 37, 0);
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.form-input{
+    margin: 10px 0;
+    width: 100%;
+    padding: 10px;
+    height: auto;
+    min-height: 40px;
+}
+
+.form-textarea{
+    margin: 10px 0;
+    width: 100%;
+    padding: 10px;
+    min-height: 100px;
+    resize: vertical;
+    font-family: "Roboto", sans-serif;
+    font-size: 0.8rem;
+}
+
+.form-submit{
+    border-radius: 15px;
+    margin-top: 15px;
+    width: 50%;
+    height: 35px;
+    background-color: antiquewhite;
+    border: none;
+}
+
+.post{
+    color: white;
+    background-color: rgb(92, 63, 0);
+    height: auto;
+    width: 90vw;
+    padding: 5px 20px;
+    margin: 2rem 5rem;
+}
+
+.post h2{
+    color: rgb(199, 145, 29);
+}
+
+.view-page-btn button{
+    width: 5vw;
+    height: 3vh;
+    border: none;
+    border-radius: 20px;
+    margin: 5px 0px;
+}
+
+.view-page-btn #edit-btn{
+    background-color: rgb(243, 193, 56);
+    font-family: cursive;
+}
+
+.view-page-btn #delete-btn{
+    background-color: rgb(196, 82, 82);
+    font-family: cursive;
+}

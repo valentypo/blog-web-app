@@ -1,0 +1,14 @@
+<%- include("partials/header.ejs") %>
+
+    <div class="main-container">
+        <div class="form-container">
+            <form action="/edited/<%= blog.id %>" method="POST" class="blog-form">
+                <label class="form-label">Edit your Blog!</label>
+                <input type="text" name="title" placeholder="Input Title" class="form-input" value="<%= blog.title %>">
+                <textarea name="blog-content" placeholder="Input Blog" class="form-textarea"><%= blog.content %></textarea>
+                <input type="submit" value="OK" class="form-submit" >
+            </form>
+        </div>
+    </div>
+
+<%- include("partials/footer.ejs") %>
